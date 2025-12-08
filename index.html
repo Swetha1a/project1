@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bootstrap Project</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+@media (max-width: 768px) {
+  h1, h2, h3, h4, h5, h6, p, button {
+    text-align: center !important;
+  }
+
+  .inbox2, .inbox3, .inbox4, .inbox5, .inbox6, .inbox8, .inbox9 {
+    text-align: center !important;
+  }
+
+  .headerline, .headerline2, .headerline3 {
+    margin: 15px auto !important;
+  }
+}
+
+
+.section1 .row {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .section1 .row {
+    text-align: center;
+  }
+  .inbox2 img {
+    width: 250px !important;
+    margin-bottom: 20px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .box2 p {
+    font-size: 15px;
+  }
+}
+
+
+.section3 .col-lg-4 {
+  margin-bottom: 25px;
+}
+
+@media (max-width: 768px) {
+  .section3 {
+    padding: 30px 10px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .triangle-down {
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-top: 25px solid #639ed8;
+  }
+}
+
+
+.img1 {
+  width: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .section5 .col-lg,
+  .section5 .col-md-4,
+  .section5 .col-md-6,
+  .section5 .col-sm-12 {
+    margin-bottom: 20px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .section6 h1 {
+    font-size: 24px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .icon img {
+    width: 25px;
+  }
+
+  .inbox9 p, .inbox9 a {
+    font-size: 14px;
+  }
+}
+
+  .box {
+    background-color: white;
+  }
+
+  .headerline {
+    background-color: aliceblue;
+    width: 52%;
+    height: 2px;
+    margin: bottom;
+  }
+
+  .section1 {
+    background-color: #639ed8;
+    color: white;
+  }
+
+  .inbox2 {
+    text-align: right;
+  }
+
+  .inbox3 {
+    margin-top: 80px;
+  }
+
+  .section2 {
+    text-align: center;
+  }
+
+  .but {
+    color: blue;
+    background-color: white;
+    border-color: white;
+   
+  }
+
+  .but2 {
+    color: blue;
+    border-color: blue;
+    background-color: white;
+    
+  }
+
+  .headerline3 {
+    background-color: aliceblue;
+    width: 10%;
+    height: 4px;
+    margin: auto;
+    text-align: center;
+    align-content: center;
+  }
+
+  .section3 {
+    text-align: center;
+    min-height: 250px;
+    background-color: #639ed8;
+    align-content: center;
+    color: white;
+  }
+
+  .section4 {
+    text-align: center;
+    min-height: 250px;
+    background-color: #000307df;
+    align-content: center;
+    color: white;
+  }
+
+  .headerline2 {
+    background-color: aliceblue;
+    width: 25%;
+    height: 2px;
+    margin: auto;
+  }
+
+  .p1 {
+    margin-top: 15px;
+  }
+
+  .section5 {
+    text-align: center;
+    min-height: 250px;
+    align-content: center;
+    margin-top: 20px;
+  }
+
+  .img1 {
+    height: 235px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .section6 {
+    text-align: center;
+    align-content: center;
+    min-height: 250px;
+    background-color:#000307df;
+    color: white;
+  }
+
+  .section7 {
+    text-align: center;
+    align-content: center;
+    min-height: 250px;
+    background-color: white;
+    color: black;
+  }
+
+  .inbox10 {
+    margin-top: 10px;
+
+  }
+
+  .ruler {
+    width: 50px;
+    height: 50px;
+    align-content: end;
+    margin: auto;
+    border-radius: 50%;
+    border: 2px solid white;
+  }
+
+  .fabric {
+    width: 50px;
+    height: 50px;
+    align-content: center;
+    margin: auto;
+    border-radius: 50%;
+    border: 2px solid white;
+  }
+
+  .suit {
+    width: 50px;
+    height: 50px;
+    align-content: end;
+    margin: auto;
+    border-radius: 50%;
+    border: 2px solid white;
+  }
+
+  .triangle-down {
+    width: 0;
+    height: 0;
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+    border-top: 30px solid #639ed8;
+    margin: auto;
+  }
+</style>
+
+<body>
+  <section class="box">
+    <div class="container">
+      <div class="row">
+        <div class="inbox">
+
+          <h1><b>INDOCHINO</b></h1>
+
+          <h6>MADE TO MEASURE</h6>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section1">
+    <div class="container">
+      <div class="row">
+        <div class="col">
+          <div class="inbox2">
+            <img src="pngegg.png" height="500px" width="150px" alt="" />
+          </div>
+        </div>
+        <div class="col">
+          <div class="inbox3">
+            <h1> <b> THE TAILOR IS IN </b></h1>
+            <p>
+              The ultimate coustom menswear experience <br />
+              is now in <b>Chinook Centre.</b>
+            </p>
+            <br>
+            <div class="headerline"></div>
+            <br>
+            <p>
+              Visit us by April 30 to be entered in a draw <br />
+              for a perfectly tailored wardrobe.
+            </p>
+            <br>
+            <button type="button" class="but">BOOK AN APPOINMENT</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <br />
+
+  <section class="section2">
+    <div class="container">
+      <div class="box2">
+        <div class="row">
+          <div class="col">
+            <div class="inbox4" style="margin-top: 15px;">
+              <h2>THE MADE TO MEASURE DIFFERENCE</h2>
+              <div class="headerline3"></div>
+              <br />
+              <p>We create suits and shirts customized to your extra
+                  measurements and personal style, at <br />
+                  excellent prices.
+              </p>
+              <br />
+              <button type="button" class="but2" style="margin-bottom: 15px;">SEE THE SUITS</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <br />
+
+  <section class="section3">
+    <div class="container">
+      <div class="box3">
+        <div class="row">
+          <div class="col-lg-4 col-md-6 col-sm-12" style="margin-top: 15px;">
+            <div class="inbox5">
+              <div class="ruler">
+                <img src="icons8-ruler-vertical-32.png" alt="">
+              </div>
+              <p>COME SEE US</p>
+              <div class="headerline2"></div>
+              <p class="p1">
+                Shedule an appoinment with Style Guide.
+                <br />
+                we'll take your measurements and walk you through all your
+                suiting options.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-12"  style="margin-top: 15px;">
+            <div class="inbox5">
+              <div class="fabric">
+                <img src="icons8-towel-32.png" alt="">
+              </div>
+              <p>MAKE YOUR OWN</p>
+
+              <div class="headerline2"></div>
+              <p class="p1">
+                Choose the fabrics you love and the <br />
+                customization you can't live without everything from laples
+                and linings to monograms and contrast buttonhole stitching.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12 col-sm-12" style="margin-top: 15px;">
+            <div class="inbox5">
+              <div class="suit">
+                <img src="icons8-suit-32 (1).png" alt="" >
+              </div>
+              <p>PERFECT THE FIT</p>
+              <div class="headerline2"></div>
+              <p class="p1">
+                When your suits arrives in around four weeks, come back to our
+                showroom for any final alternations-our expert tailores will
+                ensure your garments fits just right.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+  </section>
+
+  <section class="section4">
+    <div class="triangle-down"></div>
+
+    <div class="container">
+      <div class="box4">
+        <div class="row">
+          <div class="col">
+            <div class="inbox6">
+              <br>
+              <br>
+              <h3>VISIT US AT CHINOOK CENTRE</h3>
+              <p>
+                Mon to Sat 9:30-9
+                <br />
+                Sun 11-7
+                <br />
+                Across from Lululemon on level 1
+                <br />
+                <br />
+
+                Grand Opening On April 6
+              </p>
+              <br>
+              <button type="button" class="but" style="margin-bottom: 15px;">BOOK AN APPOINMENT</button>
+              <br>
+              <br>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section5">
+    <div class="container">
+      <div class="box5">
+        <div class="row">
+          <div class="col">
+            <div class="box">
+              <h1>#INDOCHINO</h1>
+              <div class="headerline3"></div>
+            </div>
+          </div>
+          <br />
+          <br />
+          <br />
+          <br />
+          <div class="row">
+            <div class="col-lg col-md-4 col-sm-12 ">
+              <div class="inbox10">
+                <img src="groom.avif" alt="" class="img1" />
+              </div>
+            </div>
+            <div class="col-lg col-md-4 col-sm-12">
+              <div class="inbox10">
+                <img src="bride.avif" alt="" class="img1" />
+              </div>
+            </div>
+            <div class="col-lg col-md-4 col-sm-12">
+              <div class="inbox10">
+                <img src="bride2.avif" alt="" class="img1" />
+              </div>
+            </div>
+            <div class="col-lg col-md-6 col-sm-12">
+              <div class="inbox10">
+                <img src="couples.avif" alt="" class="img1" />
+              </div>
+            </div>
+            <div class="col-lg col-md-6 col-sm-12">
+              <div class="inbox10">
+                <img src="bride3.avif" alt="" class="img1" />
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-lg col-md-4 col-sm-12">
+              <div class="inbox10">
+                <img src="groom3.avif" alt="" class="img1" />
+              </div>
+            </div>
+            <div class="col-lg col-md-4 col-sm-12">
+              <div class="inbox10">
+                <img src="bride4.avif" alt="" class="img1" />
+              </div>
+            </div>
+            <div class="col-lg col-md-4 col-sm-12
+            ">
+              <div class="inbox10">
+                <img src="groom4.avif" alt="" class="img1" />
+              </div>
+            </div>
+            <div class=" col-lg col-md-6 col-sm-12">
+              <div class="inbox10">
+                <img src="groom2.avif" alt="" class="img1" />
+              </div>
+            </div>
+            <div class="col-lg col-md-6 col-sm-12">
+              <div class="inbox10">
+                <img src="friends.avif" alt="" class="img1" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <br>
+  <br>
+  <section class="section6">
+    <div class="container">
+      <div class="box6">
+        <div class="row">
+          <div class="col">
+            <div class="inbox8">
+              <br>
+              <h5 style="margin-top: 15px;"> INDOCHINO IN THE NEWS </h5>
+              <br>
+              <h1> <i> "Indochino: The It's-Too-Good-To-Be-
+                  <br>
+                  True-That's-Actually-Custom-Suit."</h1>
+              </i>
+              <br>
+
+              <br>
+              <p>-Forbes</p>
+              <br>
+              <button type="button" class="but">BOOK AN APPOINMENT</button>
+              <br>
+              <br>
+              <br>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section7">
+    <div class="container">
+      <div class="box7">
+        <div class="row">
+          <div class="col">
+            <div class="inbox9">
+              <div class="icon">
+                <img src="fbb.png" alt="" class="me-2">
+                <img src="icons8-twitter-bird-20.png" alt="" class="me-2">
+                <img src="icons8-instagram-old-20.png" alt="" class="me-2">
+              </div>
+              <p style="margin-top: 15px;">Copyright 2006-2017Indochino Inc. All rights reserved.</p>
+
+              <a href="">"See the contest terms and conditions.</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+
+</html>
